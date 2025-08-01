@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./js/bootstrap.css">
+    <link rel="stylesheet" href="./Css/style.css">
+    <link rel="stylesheet" href="./Css/font.css">
+</head>
+<body>
+    
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm ">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-dark" href="#">
+        <img src="./img/logo.png" alt=""  class="me-2">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link text-dark" href="#">Features</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" href="#">Pricing</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" href="#">Docs</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" href="#">Blog</a>
+          </li>
+          <li class="nav-item">
+            <a class="btn btn-dark ms-2" href="#">Login</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <div class="container hero-section">
+    <div class="row align-items-center">
+      <div class="col-lg-6 hero-text">
+        <h1>Always<br>Ready to Code.</h1>
+        <p>Spin up fresh, automated dev environments for each task, in the cloud, in seconds.</p>
+        <div class="d-flex align-items-center mt-4">
+          <a href="#" class="btn btn-try px-4 py-2 me-3">Try Now</a>
+          <span>Open a workspace.<br>Start from any Git context.</span>
+        </div>
+        <div class="platform-icons mt-4">
+          <img src="./img/icons.png" alt="">
+          <img src="./img/icons2.png" alt="">
+          <img src="./img/icons3.png" alt="">
+        </div>
+      </div>
+      <div class="col-lg-6 img-side mt-5 mt-lg-0">
+        <img src="./img/header-bg.png" alt="Gitpod Illustration">
+      </div>
+    </div>
+  </div>
+
+
+
+<div class="container section-2">
+  <div class="lead-text mb-5 text-center">
+    Select project,<br>
+    <span class="strike ">check dependencies, checkout branch, view readme.txt, install tools, run build, run test,</span><br>
+    start coding.
+  </div>
+  <div class="row align-items-center">
+    <div class="col-lg-6">
+      <h5 class="fw-bold">Think CI/CD for dev environments</h5>
+      <p>
+        We invented prebuilds so application code, configuration and infrastructure can all be stored as
+        machine-executable code in your git repositories and applied to dev environments automatically and continuously.
+      </p>
+      <div class="d-flex gap-3 mt-3">
+        <a href="#" class="btn btn-warning">More on prebuilds</a>
+        <a href="#" class="btn btn-danger">Documentation</a>
+      </div>
+    </div>
+    <div class="col-lg-6 content-image mt-4 mt-lg-0">
+      <img src="./img/section.png" alt="" class="img-fluid rounded shadow">
+    </div>
+  </div>
+</div>
+
+  <div class="container section-alt text-center">
+    <h2>Remote-first. Secure by design.</h2>
+    <div class="row align-items-center mt-4">
+      <div class="col-lg-10 offset-lg-1">
+        <img src="./img/main-bg.png" alt="" class="img-fluid rounded shadow">
+        <p class="mt-4">You no longer need an over-powered laptop to code, Gitpod works just as smoothly on a Chromebook or iPad. All you need is a browser. Gitpod centralizes all source code and never stores it on insecure machines and networks.</p>
+        <div class="d-flex justify-content-center gap-3 mt-3">
+          <a href="#" class="btn btn-outline-dark">🧩 Chrome Extension</a>
+          <a href="#" class="btn btn-outline-danger">🦊 Firefox Extension</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  
+  <div class="container py-5">
+    <h2 class="text-center mb-5 fw-bold">Used by 400,000+ developers.</h2>
+
+    <div class="row justify-content-center">
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <p>GitPod is incredibly cool.<br>In my opinion, this is a big step in open source software contribution. I'm excited to see where we go from here.</p>
+          <div class="d-flex align-items-center mt-3">
+            <img src="./img/deve.png" alt="" class="rounded-circle me-3" width="50" height="50">
+            <div>
+              <strong>Ben Halpern</strong><br>
+              Creator and Co-founder <br>@forem & @ThePracticalDev
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <p>Let’s say we were overwhelmed how smooth @gitpod workspaces creation & own Docker image for workspaces worked.</p>
+          <p>Plus, installing @code extensions from the store and integrating @gitlab CI. That blew my mind entirely, and that is hard ;)</p>
+          <div class="d-flex align-items-center mt-3">
+            <img src="./img/deve2.png" alt="" class="rounded-circle me-3" width="50" height="50">
+            <div>
+              <strong>Michael Friedrich</strong><br>
+              Developer Evangelist<br>@GitLab
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <p>Look at any PR (pull request) in a full coding environment where you can edit, build, and test the PR code, by just prepending <code>gitpod.io#</code> to the PR URL.</p>
+          <p>Super useful for reviewing/testing stuff without having to check it out locally!</p>
+          <div class="d-flex align-items-center mt-3">
+            <img src="./img/deve3.png" alt="" class="rounded-circle me-3" width="50" height="50">
+            <div>
+              <strong>Julius Volz</strong><br>
+              Creator<br>@PrometheusIO
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5">
+      <div class="row justify-content-center company-logos">
+        <div class="col-4 col-sm-3 col-md-2">
+          <img src="./img/logos.png" class="img-fluid" alt="">
+        </div>
+        <div class="col-4 col-sm-3 col-md-2">
+          <img src="./img/logos2.png" class="img-fluid" alt="">
+        </div>
+        <div class="col-4 col-sm-3 col-md-2">
+          <img src="./img/logos3.png" class="img-fluid" alt="">
+        </div>
+        <div class="col-4 col-sm-3 col-md-2">
+          <img src="./img/logos4.png" class="img-fluid" alt="">
+
+  </div>
+        <div class="col-4 col-sm-3 col-md-2">
+          <img src="./img/logos5.png" class="img-fluid" alt="">
+        </div>
+        <div class="col-4 col-sm-3 col-md-2">
+          <img src="./img/logos6.png" class="img-fluid" alt="">
+        </div>
+        <div class="col-4 col-sm-3 col-md-2">
+          <img src="./img/logos7.png" class="img-fluid" alt="">
+        </div>
+        <div class="col-4 col-sm-3 col-md-2">
+          <img src="./img/logos8.png" class="img-fluid" alt="">
+        </div>
+        <div class="col-4 col-sm-3 col-md-2">
+          <img src="./img/logos9.png" class="img-fluid" alt="">
+        </div>
+        <div class="col-4 col-sm-3 col-md-2">
+          <img src="./img/logos0.png" class="img-fluid" alt="">
+        </div>
+        <div class="col-4 col-sm-3 col-md-2">
+          <img src="./img/logos01.png" class="img-fluid" alt="">
+        </div>
+        <div class="col-4 col-sm-3 col-md-2">
+          <img src="./img/logos02.png" class="img-fluid" alt="">
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+
+
+
+    <div class="container py-5">
+    <h2 class="text-center mb-5 fw-bold">Get started now</h2>
+    <div class="row justify-content-center">
+      
+      <div class="col-md-5 card-box text-center">
+        <h5 class="mb-4">Connect Git repository</h5>
+        <p>Select a Git provider to start with an existing project from any Git context.</p>
+        <button class="btn btn-danger btn-provider">
+          <img src="https://about.gitlab.com/images/press/logo/png/gitlab-icon-rgb.png" alt="GitLab" width="20" class="me-2">
+          Continue with GitLab
+        </button>
+        <button class="btn btn-dark btn-provider">
+          <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" width="20" class="me-2">
+          Continue with GitHub
+        </button>
+        <button class="btn btn-primary btn-provider">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Bitbucket-blue-logomark-only.svg/512px-Bitbucket-blue-logomark-only.svg.png" alt="Bitbucket" width="20" class="me-2">
+          Continue with Bitbucket
+        </button>
+        <p class="mt-3">Or prefix any GitLab, GitHub or Bitbucket URL with <br>
+          <span class="badge bg-warning text-dark mt-2">gitpod.io/#</span>
+        </p>
+      </div>
+
+      <div class="col-md-5 card-box">
+        <h5 class="mb-4 text-center">Launch an example workspace</h5>
+        <p>Dive into one of our example workspaces</p>
+        <ul class="list-group">
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="20" class="me-2"> Node or TypeScript</span>
+            <button class="btn btn-dark btn-sm">Launch workspace</button>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="20" class="me-2"> Python</span>
+            <button class="btn btn-dark btn-sm">Launch workspace</button>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" width="20" class="me-2"> Go</span>
+            <button class="btn btn-dark btn-sm">Launch workspace</button>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-plain.svg" width="20" class="me-2"> Rust</span>
+            <button class="btn btn-dark btn-sm">Launch workspace</button>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+  <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="20" class="me-2"> Java</span>
+            <button class="btn btn-dark btn-sm">Launch workspace</button>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/svelte/svelte-original.svg" width="20" class="me-2"> Svelte</span>
+            <button class="btn btn-dark btn-sm">Launch workspace</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <div class="col-md-3 mb-4">
+          <h6 class="fw-bold">Gitpod</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-decoration-none text-muted">Home</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Features</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Pricing</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Changelog</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Self-Hosted</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Gitpod vs GitHub Codespaces</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Status</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h6 class="fw-bold">Developer</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-decoration-none text-muted">Getting started</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Screencasts</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Blog</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Documentation</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Report a bug</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Community</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h6 class="fw-bold">Company</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-decoration-none text-muted">About</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Careers</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Contact</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Media Kit</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h6 class="fw-bold">Legal</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-decoration-none text-muted">Imprint</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Terms of Service</a></li>
+            <li><a href="#" class="text-decoration-none text-muted">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="text-center text-muted py-3">
+        <small>© Copyright © 2021 Gitpod</small>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
